@@ -1,0 +1,2 @@
+import React from 'react';
+export default function App(){return (<div className='flex items-center justify-center h-screen bg-gradient-to-b from-black via-gray-900 to-blue-900 text-white text-center'><div><h1 className='text-6xl font-bold'>Chess</h1><h2 className='text-2xl'>C-Wheat Addition</h2></div></div>);}
